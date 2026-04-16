@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog - Lifestyle, Health & More</title>
+
+  <!-- Google Fonts: tipografía personalizada -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- HEADER / NAV -->
+  <header class="site-header">
+    <nav class="nav-container">
+      <a href="#" class="nav-logo">TheBlog</a>
+      <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Lifestyle</a></li>
+        <li><a href="#">Health</a></li>
+        <li><a href="#">Gaming</a></li>
+        <li><a href="#">Travel</a></li>
+        <li><a href="#">Food</a></li>
+        <li><a href="#">Business</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="main-wrapper">
+
+    <!-- ===== SECCIÓN SUPERIOR: FEATURED CARDS + NEWSLETTER ===== -->
+    <section class="featured-section" aria-label="Featured articles">
+
+      <!-- Fila de 3 cards destacadas -->
+      <div class="cards-grid">
+
+        <!-- Card 1: Lifestyle -->
+        <article class="card card--featured">
+          <img
+            src="img/mountains-lake.jpg"
+            alt="Vista aérea de un lago turquesa rodeado de montañas rocosas"
+            class="card__image"
+          />
+          <div class="card__overlay">
+            <span class="badge badge--lifestyle">LIFESTYLE</span>
+            <h2 class="card__title">The Most Popular Places to Visit in the World</h2>
+            <p class="card__source">Top Places</p>
+          </div>
+        </article>
+
+        <!-- Card 2: Health -->
+        <article class="card card--featured">
+          <img
+            src="img/yoga-pose.jpg"
+            alt="Persona haciendo una pose avanzada de yoga en la playa al atardecer"
+            class="card__image"
+          />
+          <div class="card__overlay">
+            <span class="badge badge--health">HEALTH</span>
+            <h2 class="card__title">Does Exercise Help with your Productivity</h2>
+            <p class="card__source">Health Chat</p>
+          </div>
+        </article>
+
+        <!-- Card 3: Gaming -->
+        <article class="card card--featured">
+          <img
+            src="img/mushroom-gaming.jpg"
+            alt="Mano sosteniendo un hongo rojo de videojuego sobre fondo verde oscuro"
+            class="card__image"
+          />
+          <div class="card__overlay">
+            <span class="badge badge--gaming">GAMING</span>
+            <h2 class="card__title">Can Playing Video Games Help Reduce Stress?</h2>
+            <p class="card__source">Game Play</p>
+          </div>
+        </article>
+
+      </div><!-- /cards-grid -->
+
+      <!-- Fila inferior: card grande Travel + Newsletter -->
+      <div class="bottom-row">
+
+        <!-- Card grande: Travel -->
+        <article class="card card--large">
+          <img
+            src="img/boat-mountains.jpg"
+            alt="Vista desde la proa de un bote de madera hacia montañas nevadas y un lago alpino"
+            class="card__image"
+          />
+          <div class="card__overlay card__overlay--bottom">
+            <span class="badge badge--travel">TRAVEL</span>
+          </div>
+        </article>
+
+        <!-- Newsletter -->
+        <aside class="newsletter" aria-label="Suscripción al newsletter">
+          <h3 class="newsletter__title">Subscribe to our Newsletter</h3>
+          <p class="newsletter__subtitle">No Spam. Only one email per week.</p>
+          <div class="newsletter__form" role="form" aria-label="Formulario de suscripción">
+            <input
+              type="text"
+              class="newsletter__input"
+              placeholder="First Name"
+              aria-label="Tu nombre"
+            />
+            <input
+              type="email"
+              class="newsletter__input"
+              placeholder="Email Address"
+              aria-label="Tu correo electrónico"
+            />
+            <button class="newsletter__btn" type="button">SUBSCRIBE</button>
+          </div>
+        </aside>
+
+      </div><!-- /bottom-row -->
+
+    </section>
+
+    <!-- ===== SECCIÓN INFERIOR: ARTÍCULO + SIDEBAR ===== -->
+    <section class="content-section" aria-label="Artículo principal y sidebar">
+
+      <!-- Columna principal: artículo -->
+      <article class="main-article">
+        <span class="badge badge--travel">TRAVEL</span>
+        <h1 class="article__title">Where to Visit on Your Next Vacation</h1>
+        <p class="article__meta">Written by <strong>Jane Doe</strong> on December 02, 2019</p>
+        <p class="article__excerpt">
+          There are thousands of places you can visit on your next vacation. In this post
+          we'll show you the top destinations to consider for your next adventure...
+          <a href="#" class="read-more">Continue Reading ↗</a>
+        </p>
+
+        <!-- Grid de 4 sub-artículos -->
+        <div class="sub-articles-grid">
+
+          <article class="sub-card">
+            <img
+              src="img/beach-friends.jpg"
+              alt="Grupo de amigos alrededor de una fogata en la playa durante la noche"
+              class="sub-card__image"
+            />
+            <h3 class="sub-card__title">Time for the Beach and Friends</h3>
+            <p class="sub-card__excerpt">Many people live so close to amazing scenery, yet they rarely take...</p>
+            <a href="#" class="read-more">Continue Reading ↗</a>
+          </article>
+
+          <article class="sub-card">
+            <img
+              src="img/milkyway-lake.jpg"
+              alt="Vía Láctea reflejada en un lago sereno con un muelle de madera"
+              class="sub-card__image"
+            />
+            <h3 class="sub-card__title">Are you Ready for an Experience?</h3>
+            <p class="sub-card__excerpt">Check out these awesome places you'll want to visit as you set your...</p>
+            <a href="#" class="read-more">Continue Reading ↗</a>
+          </article>
+
+          <article class="sub-card">
+            <img
+              src="img/kids-park.jpg"
+              alt="Niños corriendo y jugando en un parque arbolado y soleado"
+              class="sub-card__image"
+            />
+            <h3 class="sub-card__title">Take Me Back in Time</h3>
+            <p class="sub-card__excerpt">How nice would the be to go back in time and enjoy the youth...</p>
+            <a href="#" class="read-more">Continue Reading ↗</a>
+          </article>
+
+          <article class="sub-card">
+            <img
+              src="img/athlete-training.jpg"
+              alt="Atleta en posición de salida en una pista de atletismo bajo un puente"
+              class="sub-card__image"
+            />
+            <h3 class="sub-card__title">Here are the Best Ways to Train</h3>
+            <p class="sub-card__excerpt">Learn about the best ways to train to get the most of your workout...</p>
+            <a href="#" class="read-more">Continue Reading ↗</a>
+          </article>
+
+        </div><!-- /sub-articles-grid -->
+      </article>
+
+      <!-- Sidebar -->
+      <aside class="sidebar" aria-label="Categorías y posts recientes">
+
+        <!-- Categories -->
+        <section class="sidebar__widget" aria-labelledby="categories-heading">
+          <h2 id="categories-heading" class="sidebar__heading">Categories</h2>
+          <ul class="category-list">
+            <li class="category-list__item">
+              <a href="#" class="category-list__link">Lifestyle</a>
+              <span class="category-list__count">32</span>
+            </li>
+            <li class="category-list__item">
+              <a href="#" class="category-list__link">Health</a>
+              <span class="category-list__count">41</span>
+            </li>
+            <li class="category-list__item">
+              <a href="#" class="category-list__link">Gaming</a>
+              <span class="category-list__count">27</span>
+            </li>
+            <li class="category-list__item">
+              <a href="#" class="category-list__link">Travel</a>
+              <span class="category-list__count">21</span>
+            </li>
+            <li class="category-list__item">
+              <a href="#" class="category-list__link">Food</a>
+              <span class="category-list__count">15</span>
+            </li>
+            <li class="category-list__item">
+              <a href="#" class="category-list__link">Business</a>
+              <span class="category-list__count">28</span>
+            </li>
+          </ul>
+        </section>
+
+        <!-- Recent Posts -->
+        <section class="sidebar__widget" aria-labelledby="recent-heading">
+          <h2 id="recent-heading" class="sidebar__heading">Recent Posts</h2>
+          <ul class="recent-list">
+
+            <li class="recent-list__item">
+              <img
+                src="img/recent-mountains.jpg"
+                alt="Montañas verdes con niebla al amanecer"
+                class="recent-list__thumb"
+              />
+              <div class="recent-list__info">
+                <a href="#" class="recent-list__title">Top Destinations to Visit in the World</a>
+                <time class="recent-list__date" datetime="2021-01-02">January 02, 2021</time>
+              </div>
+            </li>
+
+            <li class="recent-list__item">
+              <img
+                src="img/recent-gaming.jpg"
+                alt="Persona con gafas de realidad virtual en un entorno oscuro y futurista"
+                class="recent-list__thumb"
+              />
+              <div class="recent-list__info">
+                <a href="#" class="recent-list__title">Experience the Future of the 3d Gaming Experience</a>
+                <time class="recent-list__date" datetime="2021-01-04">January 04, 2021</time>
+              </div>
+            </li>
+
+            <li class="recent-list__item">
+              <img
+                src="img/recent-travel.jpg"
+                alt="Camino sinuoso que desaparece entre montañas al anochecer"
+                class="recent-list__thumb"
+              />
+              <div class="recent-list__info">
+                <a href="#" class="recent-list__title">Take a Trip to The End of The World</a>
+                <time class="recent-list__date" datetime="2021-01-05">January 05, 2021</time>
+              </div>
+            </li>
+
+          </ul>
+        </section>
+
+      </aside>
+    </section><!-- /content-section -->
+
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2024 TheBlog. Todos los derechos reservados.</p>
+  </footer>
+
+</body>
+</html>
